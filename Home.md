@@ -1,6 +1,6 @@
 # Main wiki of [Nuxoblivius](https://github.com/NotElementImport/nuxoblivius-package)
-* [StoreManager](https://github.com/NotElementImport/nuxoblivius-package)
-  * [Basic](https://github.com/NotElementImport/nuxoblivius-package)
+* [StoreManager](https://github.com/NotElementImport/nuxoblivius-package/wiki/StateManager)
+  * [Basic](https://github.com/NotElementImport/nuxoblivius-package/wiki/StateManager)
   * [API](https://github.com/NotElementImport/nuxoblivius-package)
     * [Basic One](https://github.com/NotElementImport/nuxoblivius-package)
     * [Basic Many](https://github.com/NotElementImport/nuxoblivius-package)
